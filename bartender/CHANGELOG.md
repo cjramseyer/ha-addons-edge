@@ -1,4 +1,23 @@
 # Changelog since v0.26.3
+- Merge pull request #228 from cjramseyer/dev
+
+fix(release-drafter): use correct change-template variables 
+- Merge pull request #227 from cjramseyer/fix/release-drafter-variables
+
+fix(release-drafter): use correct change-template variables 
+- fix(release-drafter): use correct change-template variables
+
+Replace undefined \ with \ which provides
+the PR number or commit reference.
+
+Updated template:
+  FROM: - \ @\ (#\)
+  TO:   - \ (\) \
+
+This ensures release notes display PR/commit references correctly instead
+of showing literal variable names.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com> 
 - Merge pull request #226 from cjramseyer/dev
 
 fix(release-drafter): revert to working labels syntax 
