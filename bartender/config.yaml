@@ -1,6 +1,6 @@
 name: BarTender
 description: 'Manage your bar: track kegs, taps, and stock with a web UI.'
-version: ba7e0f2
+version: 0.27.1
 slug: bartender
 url: https://github.com/cjramseyer/BarTender
 arch:
