@@ -1,4 +1,22 @@
 # Changelog since v0.26.3
+- Merge pull request #224 from cjramseyer/dev
+
+fix(release-drafter): migrate to new syntax 
+- Merge pull request #223 from cjramseyer/fix/release-drafter-config
+
+fix(release-drafter): migrate to new syntax 
+- fix(release-drafter): migrate to new release-drafter syntax
+
+- Replace deprecated 'labels' field with 'when' conditions in categories
+- Replace deprecated 'version-resolver' structure with 'semver-increment' in categories
+- Update 'change-template' to use new namespaced variables (\, \, \)
+- Add 'Breaking Changes' category with 'major' semver-increment
+- Include 'bugfix' label in patch version category
+- Include 'new-feature' label in minor version category
+
+Fixes release-drafter workflow failures due to deprecated configuration syntax.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com> 
 - Merge pull request #222 from cjramseyer/dev
 
 Release: Improve category management and shopping list UX 
