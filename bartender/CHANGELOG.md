@@ -1,4 +1,24 @@
 # Changelog since v0.26.3
+- Merge pull request #226 from cjramseyer/dev
+
+fix(release-drafter): revert to working labels syntax 
+- Merge pull request #225 from cjramseyer/fix/release-drafter-labels-syntax
+
+fix(release-drafter): revert to working labels syntax 
+- fix(release-drafter): revert to working labels syntax
+
+The 'when' field with array syntax was invalid. Reverted to the proven
+'labels' field syntax which is widely supported and has worked reliably.
+
+Also updated change-template to use new namespaced variables:
+- \ instead of \
+- \ instead of \
+- \ instead of \
+
+Added 'Breaking Changes' category, 'bugfix' and 'new-feature' labels
+to match the repository's label scheme.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com> 
 - Merge pull request #224 from cjramseyer/dev
 
 fix(release-drafter): migrate to new syntax 
