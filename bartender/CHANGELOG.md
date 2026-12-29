@@ -1,8 +1,8 @@
 ## What's Changed
 
-## 🐛 Bug Fixes
+## 🚀 Features
 
-- Merge dev into main (#232) @cjramseyer
-- Fix: Convert category datalist to select dropdown (#231) @cjramseyer
+- Add shopping list sort functionality (by drink, ingredient, alphabetically) (#235) @cjramseyer
+- Add sort options to shopping list page (#233) @cjramseyer
 
-**Full Changelog**: https://github.com/cjramseyer/BarTender/compare/v0.27.1...v0.27.2
+**Full Changelog**: https://github.com/cjramseyer/BarTender/compare/v0.27.2...v0.28.0
